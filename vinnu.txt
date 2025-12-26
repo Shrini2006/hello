@@ -1,3 +1,4 @@
  hi!!
  hello!!
  bye
+ learning 6th program of git
